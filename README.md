@@ -136,7 +136,7 @@ The model caught **288 of 374 customers who left (77%)**. False alarms (251) cos
 
 The app runs on **localhost** (as required by the task) and is also deployed on **Streamlit Community Cloud**.
 
-**Live app:** _add your streamlit.app link here_
+**Live app:** https://telco-customerchurn-pred.streamlit.app/
 
 The app lets a user enter a customer's details and returns:
 - a **Stay / Leave** prediction
