@@ -144,23 +144,27 @@ The app lets a user enter a customer's details and returns:
 - a suggested action for high-risk customers
 - the top 10 most important features
 
-Screenshots of the app are included in the project report (`Documentation.pdf`).
+Screenshots of the app are included in the project report (`documentation/Documentation.pdf`).
 
 ---
 
 ## 🗂️ Project Structure
 
 ```
-├── data_exploration.ipynb                  # Loading, cleaning, EDA, key findings
-├── model_training.ipynb                    # Feature selection, models, CV, tuning, final model
-├── app.py                                  # Streamlit web app
-├── .streamlit/config.toml                  # App colour theme
-├── WA_Fn-UseC_-Telco-Customer-Churn.csv    # Original dataset
-├── telco_clean.csv                         # Cleaned dataset (output of notebook 1)
-├── model.pkl                               # Trained Random Forest model
-├── scaler.pkl                              # Fitted StandardScaler
-├── columns.pkl                             # Training column names (used by the app)
-├── Documentation.pdf                       # Project report
+├── app.py                                    # Streamlit web app
+├── data/
+│   ├── WA_Fn-UseC_-Telco-Customer-Churn.csv  # Original dataset
+│   └── telco_clean.csv                       # Cleaned dataset (output of notebook 1)
+├── notebooks/
+│   ├── data_exploration.ipynb                # Loading, cleaning, EDA, key findings
+│   └── model_training.ipynb                  # Feature selection, models, CV, tuning, final model
+├── models/
+│   ├── model.pkl                             # Trained Random Forest model
+│   ├── scaler.pkl                            # Fitted StandardScaler
+│   └── columns.pkl                           # Training column names (used by the app)
+├── documentation/
+│   └── Documentation.pdf                     # Project report
+├── .streamlit/config.toml                    # App colour theme
 ├── requirements.txt
 └── README.md
 ```
@@ -197,7 +201,7 @@ streamlit run app.py
 ```
 The app opens at **http://localhost:8501**.
 
-To re-run the analysis, open the notebooks in order: `data_exploration.ipynb`, then `model_training.ipynb`.
+To re-run the analysis, open the notebooks in the `notebooks` folder in order: `data_exploration.ipynb`, then `model_training.ipynb`.
 
 ---
 

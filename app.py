@@ -116,15 +116,15 @@ folder = os.path.dirname(os.path.abspath(__file__))
 
 @st.cache_resource
 def load_files():
-    model = joblib.load(os.path.join(folder, "model.pkl"))
-    scaler = joblib.load(os.path.join(folder, "scaler.pkl"))
-    columns = joblib.load(os.path.join(folder, "columns.pkl"))
+    model = joblib.load(os.path.join(folder, "models", "model.pkl"))
+    scaler = joblib.load(os.path.join(folder, "models", "scaler.pkl"))
+    columns = joblib.load(os.path.join(folder, "models", "columns.pkl"))
     return model, scaler, columns
 
 try:
     model, scaler, columns = load_files()
 except FileNotFoundError:
-    st.error("model.pkl, scaler.pkl or columns.pkl not found. Put them in the same folder as app.py.")
+    st.error("model.pkl, scaler.pkl or columns.pkl not found. Put them in the models folder next to app.py.")
     st.stop()
 
 NUM_COLS = ["tenure", "MonthlyCharges"]
